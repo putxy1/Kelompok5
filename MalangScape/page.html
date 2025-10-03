@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malangscape - Wonderful Malang Tourism</title>
+    <meta name="description" content="Jelajahi keindahan Malang bersama Malangscape. Paket wisata terbaik, destinasi menawan, dan pengalaman tak terlupakan di Kota Malang, Jawa Timur.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo" onclick="scrollToSection('home')">
+                    Malangscape
+                </div>
+                
+                <div class="nav-menu" id="navMenu">
+                    <a href="#home" onclick="scrollToSection('home')">Beranda</a>
+                    <a href="#about" onclick="scrollToSection('about')">Tentang</a>
+                    <a href="#services" onclick="scrollToSection('services')">Layanan</a>
+                    <a href="#destinations" onclick="scrollToSection('destinations')">Destinasi</a>
+                    <a href="#contact" onclick="scrollToSection('contact')">Kontak</a>
+                    <button class="btn btn-primary" onclick="scrollToSection('contact')">Hubungi Kami</button>
+                </div>
+                
+                <div class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+   <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+
+        <!-- Tambahkan gambar -->
+        <img src="assets/download.jpg" alt="Wonderful Malang" class="hero-image">
+
+        <h1 class="hero-title">
+            Wonderful
+            <span class="hero-accent">Malang</span>
+        </h1>
+        <p class="hero-subtitle">
+            Jelajahi keindahan tersembunyi Kota Malang bersama Malangscape. 
+            Dari candi bersejarah hingga pegunungan yang memukau.
+        </p>
+        <div class="hero-buttons">
+            <button class="btn btn-primary btn-large">Mulai Petualangan</button>
+            <button class="btn btn-outline btn-large">Lihat Paket Wisata</button>
+        
+<!--
+        <div class="scroll-indicator">
+            <div class="scroll-wheel">
+                <div class="scroll-dot"></div>-->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title">Tentang Malangscape</h2>
+                    <p class="about-description">
+                        Malangscape adalah perusahaan pariwisata terdepan yang berkomitmen menghadirkan 
+                        pengalaman wisata tak terlupakan di Kota Malang dan sekitarnya. Kami menggabungkan 
+                        keindahan alam, kekayaan budaya, dan pelayanan terbaik untuk setiap perjalanan Anda.
+                    </p>
+                    
+                    <div class="vision-mission">
+                        <div class="vm-item">
+                            <h3 class="vm-title">Visi Kami</h3>
+                            <p class="vm-text">
+                                Menjadi penyedia layanan pariwisata terdepan yang menginspirasi dan 
+                                menghubungkan wisatawan dengan keajaiban budaya dan alam Malang.
+                            </p>
+                        </div>
+                        
+                        <div class="vm-item">
+                            <h3 class="vm-title">Misi Kami</h3>
+                            <ul class="vm-list">
+                                <li>Menghadirkan pengalaman wisata yang autentik dan berkesan</li>
+                                <li>Melestarikan budaya lokal dan mendukung ekonomi masyarakat</li>
+                                <li>Memberikan pelayanan berkualitas tinggi dengan harga terjangkau</li>
+                                <li>Menciptakan jejaring wisata berkelanjutan dan ramah lingkungan</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="assets/download.jpg" alt="Pertunjukan Budaya Malang">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- destinasion section (tes) -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <div class="destinations-grid">
+                <div class="about-text">
+                    <h2 class="section-title">Destinasi</h2>
+                    <hr>
+                    <p class="destination-description" >
+                       Malang, kota sejuk di Jawa Timur, bukan hanya terkenal dengan destinasi wisatanya, 
+                       tetapi juga sebagai surga kuliner yang menyimpan jejak sejarah dan cita rasa khas yang memanjakan lidah.
+                       Di tengah udara yang dingin, hidangan-hidangan legendaris dan inovasi kuliner modern berpadu menciptakan 
+                       pengalaman bersantap yang tak terlupakan.
+                    </p>
+                    
+                    <section class="destinations">
+                        <h2>Kuliner Malang</h2>
+                        
+      <div class="destinations-grid">
+        <div class="destination-card">
+          <div class="destination-image">
+            <img src="Bakso-malang.webp" alt="Bakso Malang">
+          </div>
+          <div class="destination-content">
+              <h3 class="destination-title">Bakso Malang:Simfoni dalam semangkuk kuah</h3>
+            <p class="destination-description">
+             Bakso di Malang jauh melampaui sekadar bola daging. Ia adalah sebuah mahakarya komplit dalam mangkuk. Begitu tiba,
+              aroma kaldu sapi yang jernih dan gurih langsung menyergap,
+              berpadu dengan wangi taburan bawang goreng dan seledri.
+             </p>
+             
+          </div>
+        </div>
+
+        <div class="destination-card">
+          <div class="destination-image">
+            <img src="_rawon_legendaris_di_Malang.webp" alt="Rawon Malang">
+            />
+          </div>
+          <div class="destination-content">
+            <h3 class="destination-title">Rawon Nguling: Hitam yang Kaya Rasa</h3>
+            <p class="destination-description">
+              Jika Bakso mewakili sisi hangat dan ceria Malang, maka Rawon Nguling menampilkan sisi yang lebih dalam, kaya rempah, dan berkarakter kuat.
+              Hidangan berkuah hitam legam ini mendapatkan warnanya dari biji kluwek, 
+              yang tidak hanya memberi warna unik tetapi juga kedalaman rasa yang sedikit pahit dan nutty.
+              
+            </p>
+          </div>
+        </div>
+
+        <div class="destination-card">
+          <div class="destination-image">
+            <img src="hot-cui-mie-malang.jpg" alt="Cwie mie Malang">
+          </div>
+          <div class="destination-content">
+            <h3 class="destination-title">Cwie Mie: Keanggunan Mie dari Kota Dingin</h3>
+            <p class="destination-description">
+             Bagi para pencinta mi, Cwie Mie adalah persembahan khas Malang yang elegan. Ia serupa mie ayam, namun tampil lebih "bersih" dan berkelas. 
+             Ciri khas utamanya terletak pada topping ayam cincang yang dimasak kering, berwarna putih bersih, 
+             dan ditaburi bawang goreng melimpah hingga menyerupai abon yang halus.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+                    
+
+
+    </section>
+    
+</body>
+</html>

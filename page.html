@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arkana Travel</title>
+    <meta name="description" content="Jelajahi keindahan Malang bersama Arkana Travel. Paket wisata terbaik, destinasi menawan, dan pengalaman tak terlupakan di Kota Malang, Jawa Timur.">
+    
+    <!-- Google Fonts -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/logo travel.png">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo" onclick="scrollToSection('home')">
+                    Arkana Travel
+                </div>
+                
+                <div class="nav-menu" id="navMenu">
+                    <a href="#home" onclick="scrollToSection('home')">Beranda</a>
+                    <a href="#about" onclick="scrollToSection('about')">Tentang</a>
+                    <a href="#destinasi" onclick="scrollToSection('destinasi')">Destinasi</a>
+                    <a href="#event" onclick="scrollToSection('event')">Event</a>
+                    <a href="#team" onclick="scrollToSection('team')">Anggota</a>
+                    <button class="btn btn-primary" href="https://wa.me/6285649518952" onclick="scrollToSection('contact')">Hubungi Kami</button>
+                </div>
+                
+                <div class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+     
+   <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+
+        <!-- Tambahkan gambar -->
+
+        <h1 class="hero-title">
+            Wonderful
+            <span class="hero-accent">Malang</span>
+        </h1>
+        <p class="hero-subtitle">
+            Jelajahi keindahan tersembunyi Kota Malang bersama Malangscape. 
+            Dari candi bersejarah hingga pegunungan yang memukau.
+        </p>
+        <div class="hero-buttons">
+           <a href="#destinasi" onclick="scrollToSection('destinasi')" type="button" class="btn btn-primary btn-large">Mulai Petualangan</a>
+           <button class="btn btn-outline btn-large">Lihat Paket Wisata</button>
+        
+<!--
+        <div class="scroll-indicator">
+            <div class="scroll-wheel">
+                <div class="scroll-dot"></div>-->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title">Tentang Arkana Travel</h2>
+                    <p class="about-description">
+                        Arkana Travel adalah perusahaan pariwisata terdepan yang berkomitmen menghadirkan 
+                        pengalaman wisata tak terlupakan di Kota Malang dan sekitarnya. Kami menggabungkan 
+                        keindahan alam, kekayaan budaya, dan pelayanan terbaik untuk setiap perjalanan Anda.
+                    </p>
+                    
+                    <div class="vision-mission">
+                        <div class="vm-item">
+                            <h3 class="vm-title">Visi Kami</h3>
+                            <p class="vm-text">
+                                Menjadi penyedia layanan pariwisata terdepan yang menginspirasi dan 
+                                menghubungkan wisatawan dengan keajaiban budaya dan alam Malang.
+                            </p>
+                        </div>
+                        
+                        <div class="vm-item">
+                            <h3 class="vm-title">Misi Kami</h3>
+                            <ul class="vm-list">
+                                <li>Menghadirkan pengalaman wisata yang autentik dan berkesan</li>
+                                <li>Melestarikan budaya lokal dan mendukung ekonomi masyarakat</li>
+                                <li>Memberikan pelayanan berkualitas tinggi dengan harga terjangkau</li>
+                                <li>Menciptakan jejaring wisata berkelanjutan dan ramah lingkungan</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!--<div class="about-image">
+                    <img src="assets/download.jpg" alt="Pertunjukan Budaya Malang">
+                </div>-->
+            </div>
+        </div>
+    </section>
+
+<!--MAUL-->
+     <section id="destinasi" class="wisata-section">
+    <h2 class="section-title">Destinasi Wisata Populer di Malang</h2>
+    <div class="wisata-container">
+
+      <!-- Bromo -->
+      <div class="wisata-card">
+        <div class="label">OPEN TRIP</div>
+        <img src="kelompok/bromo.png" alt="Gunung Bromo">
+        <div class="wisata-content">
+          <h3>Gunung Bromo</h3>
+          <p class="harga">Harga Rp 275.000/orang</p>
+          <p><strong>Alamat:</strong> Taman Nasional Bromo Tengger Semeru, Probolinggo, Jawa Timur.</p>
+          <p>Gunung Bromo terkenal dengan keindahan sunrise, lautan pasir, dan kawah yang mempesona.</p>
+          <div class="btn-group">
+            <button class="btn-detail" onclick="openModal('modal-bromo')">Detail</button>
+            <a href="https://wa.me/6285649518952" class="btn-go">Let's Go!</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coban Rondo -->
+      <div class="wisata-card">
+        <div class="label">OPEN TRIP</div>
+        <img src="kelompok/cobanrondo.png" alt="Coban Rondo">
+        <div class="wisata-content">
+          <h3>Air Terjun Coban Rondo</h3>
+          <p class="harga">Harga Rp 50.000/orang</p>
+          <p><strong>Alamat:</strong> Desa Pandesari, Kecamatan Pujon, Kabupaten Malang.</p>
+          <p>Air terjun setinggi 84 meter dengan suasana sejuk, dikelilingi hutan pinus dan taman labirin.</p>
+          <div class="btn-group">
+            <button class="btn-detail" onclick="openModal('modal-coban')">Detail</button>
+            <a href="https://wa.me/6285649518952" class="btn-go">Let's Go!</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Balekambang -->
+      <div class="wisata-card">
+        <div class="label">OPEN TRIP</div>
+        <img src="kelompok/Pantai Balekambang.png" alt="Pantai Balekambang">
+        <div class="wisata-content">
+          <h3>Pantai Balekambang</h3>
+          <p class="harga">Harga Rp 35.000/orang</p>
+          <p><strong>Alamat:</strong> Desa Srigonco, Kecamatan Bantur, Kabupaten Malang.</p>
+          <p>Pantai indah dengan pura di atas karang, dikenal sebagai "Tanah Lot-nya Malang".</p>
+          <div class="btn-group">
+            <button class="btn-detail" onclick="openModal('modal-balekambang')">Detail</button>
+            <a href="https://wa.me/6285649518952" class="btn-go">Let's Go!</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= MODAL ================= -->
+
+  <!-- Modal Bromo -->
+  <div class="modal" id="modal-bromo">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal-bromo')">&times;</span>
+      <h2>Gunung Bromo</h2>
+      <p><strong>Harga:</strong> Rp 275.000/orang</p>
+      <p><strong>Alamat:</strong> Taman Nasional Bromo Tengger Semeru, Probolinggo, Jawa Timur.</p>
+      <p>Gunung Bromo menawarkan pengalaman sunrise spektakuler, lautan pasir, dan spot foto yang ikonik. 
+         Paket wisata sudah termasuk transportasi jeep, tiket masuk, pemandu, serta sarapan ringan.</p>
+      <p><strong>Fasilitas:</strong> Transportasi, Jeep, Pemandu, Tiket masuk, Makan ringan</p>
+      <p><strong>Jam Operasional:</strong> 03.00 - 10.00 WIB</p>
+      <p><strong>Kontak WA:</strong> <a href="https://wa.me/6285649518952" target="_blank">085649518952</a></p>
+    </div>
+  </div>
+
+  <!-- Modal Coban Rondo -->
+  <div class="modal" id="modal-coban">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal-coban')">&times;</span>
+      <h2>Air Terjun Coban Rondo</h2>
+      <p><strong>Harga:</strong> Rp 50.000/orang</p>
+      <p><strong>Alamat:</strong> Desa Pandesari, Kecamatan Pujon, Kabupaten Malang.</p>
+      <p>Air Terjun Coban Rondo setinggi 84 meter ini dikelilingi hutan pinus yang asri. 
+         Tersedia taman labirin, area outbound, dan spot foto menarik.</p>
+      <p><strong>Fasilitas:</strong> Tiket masuk, Area camping, Outbound, Taman labirin</p>
+      <p><strong>Jam Operasional:</strong> 07.00 - 17.00 WIB</p>
+      <p><strong>Kontak WA:</strong> <a href="https://wa.me/6285649518952" target="_blank">085649518952</a></p>
+    </div>
+  </div>
+
+  <!-- Modal Balekambang -->
+  <div class="modal" id="modal-balekambang">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal-balekambang')">&times;</span>
+      <h2>Pantai Balekambang</h2>
+      <p><strong>Harga:</strong> Rp 35.000/orang</p>
+      <p><strong>Alamat:</strong> Dusun Sumber Jambe, Desa Srigonco, Kecamatan Bantur, Kabupaten Malang.</p>
+      <p>Pantai Balekambang terkenal dengan pura di atas batu karang yang menyerupai Tanah Lot di Bali. 
+         Cocok untuk liburan keluarga maupun hunting foto.</p>
+      <p><strong>Fasilitas:</strong> Tiket masuk, Area parkir, Gazebo, Warung makan</p>
+      <p><strong>Jam Operasional:</strong> 06.00 - 18.00 WIB</p>
+      <p><strong>Kontak WA:</strong> <a href="https://wa.me/6285649518952" target="_blank">085649518952</a></p>
+    </div>
+  </div>
+</section>
+
+  <script>
+    function openModal(id) {
+      document.getElementById(id).style.display = "flex";
+    }
+    function closeModal(id) {
+      document.getElementById(id).style.display = "none";
+    }
+    window.onclick = function(event) {
+      const modals = document.querySelectorAll(".modal");
+      modals.forEach(modal => {
+        if (event.target === modal) {
+          modal.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+<!--HAKIM-->
+  <!-- destinasion section (tes) -->
+  <section id="destinations" class="destinations">
+    <div class="container">
+      <div class="destinations-grid">
+        <div class="about-text">
+          <h2 class="title-kuliner">Kuliner Malang</h2>
+          <p class="destination-description">
+            Malang, kota sejuk di Jawa Timur, bukan hanya terkenal dengan destinasi wisatanya,
+            tetapi juga sebagai surga kuliner yang menyimpan jejak sejarah dan cita rasa khas yang memanjakan lidah.
+            Di tengah udara yang dingin, hidangan-hidangan legendaris dan inovasi kuliner modern berpadu menciptakan
+            pengalaman bersantap yang tak terlupakan.
+          </p>
+
+          <section class="destinations">
+            
+
+            <div class="destinations-grid">
+              <div class="destination-card">
+                <div class="destination-image">
+                  <img src="assets/Bakso-malang.webp" alt="Bakso Malang">
+                </div>
+                <div class="destination-content">
+                  <h3 class="destination-title">Bakso Malang:Simfoni dalam semangkuk kuah</h3>
+                  <p class="destination-description">
+                    Bakso di Malang jauh melampaui sekadar bola daging. Ia adalah sebuah mahakarya komplit dalam
+                    mangkuk. Begitu tiba,
+                    aroma kaldu sapi yang jernih dan gurih langsung menyergap,
+                    berpadu dengan wangi taburan bawang goreng dan seledri.
+                  </p>
+
+                </div>
+              </div>
+
+              <div class="destination-card">
+                <div class="destination-image">
+                  <img src="assets/_rawon_legendaris_di_Malang.webp" alt="Rawon Malang">
+
+                </div>
+                <div class="destination-content">
+                  <h3 class="destination-title">Rawon Nguling: Hitam yang Kaya Rasa</h3>
+                  <p class="destination-description">
+                    Jika Bakso mewakili sisi hangat dan ceria Malang, maka Rawon Nguling menampilkan sisi yang lebih
+                    dalam, kaya rempah, dan berkarakter kuat.
+                    Hidangan berkuah hitam legam ini mendapatkan warnanya dari biji kluwek,
+                    yang tidak hanya memberi warna unik tetapi juga kedalaman rasa yang sedikit pahit dan nutty.
+
+                  </p>
+                </div>
+              </div>
+
+              <div class="destination-card">
+                <div class="destination-image">
+                  <img src="assets/hot-cui-mie-malang.jpg" alt="Cwie mie Malang">
+                </div>
+                <div class="destination-content">
+                  <h3 class="destination-title">Cwie Mie: Keanggunan Mie dari Kota Dingin</h3>
+                  <p class="destination-description">
+                    Bagi para pencinta mi, Cwie Mie adalah persembahan khas Malang yang elegan. Ia serupa mie ayam,
+                    namun tampil lebih "bersih" dan berkelas.
+                    Ciri khas utamanya terletak pada topping ayam cincang yang dimasak kering, berwarna putih bersih,
+                    dan ditaburi bawang goreng melimpah hingga menyerupai abon yang halus.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+            
+            <div class="slider-dots">
+                <span class="dot active" onclick="currentSlide(0)"></span>
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!--MAIL-->
+
+<section class="budaya-event">
+        <h2>Budaya & Event Malang</h2>
+        <p class="subtitle">Ikon budaya dan event khas Malang yang penuh warna dan kreativitas</p>
+
+        <div class="event-container">
+
+            <!-- Topeng Malangan -->
+            <div class="event-card">
+                <div class="image-wrapper">
+                    <img src="mail/topengmalangan.png" alt="Topeng Malangan">
+                </div>
+                <h3>Topeng Malangan</h3>
+                <p>
+                    Topeng Malangan adalah seni pertunjukan tradisional khas Malang 
+                    yang menceritakan kisah-kisah klasik melalui tarian dan topeng.
+                </p>
+            </div>
+
+            <!-- Festival Malang Kembali -->
+            <div class="event-card">
+                <div class="image-wrapper">
+                    <img src="mail/festifalmalang.png" alt="Festival Malang Kembali">
+                </div>
+                <h3>Festival Malang Kembali</h3>
+                <p>
+                    Festival Malang Kembali menghadirkan nuansa tempo dulu, 
+                    menampilkan pakaian, kuliner, dan suasana jadul khas Malang.
+                </p>
+            </div>
+
+            <!-- Malang Flower Carnival -->
+            <div class="event-card">
+                <div class="image-wrapper">
+                    <img src="mail/malangflower.png" alt="Malang Flower Carnival">
+                </div>
+                <h3>Malang Flower Carnival</h3>
+                <p>
+                    Parade bunga tahunan dengan kostum megah dan penuh warna, 
+                    menjadi atraksi wisata yang paling dinanti di kota Malang.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    
+          <!--MISBAH-->
+          
+<section id="team">
+<h2>MEET WITH OUR TEAM</h2>
+<div class="team-container">
+
+
+    <div class="team-member">
+        <img src="assets/Team/Devita Aulia Putri .jpg" alt="putri">
+        <h3>Devita Aulia Putri</h3>
+        <p class="peran">Ketua kelompok</p>
+        <p>deskripsi</p>
+        <div class="social-links">
+            <a href="https://www.instagram.com/puttxy1_?igsh=MXhjYmRseXpobjN0OQ=="><i class="fab fa-instagram"></i></a>
+            <a href="https://github.com/putxy1"><i class="fab fa-github"></i></a>
+            <a href="https://www.tiktok.com/@puutt_2?_t=ZS-90A2q2IM9Ja&_r=1"><i class="fab fa-tiktok"></i></a>
+        </div>
+</div>
+
+<div class="team-member">
+    <img src="assets/Team/MIRZA MAULANA AHMAD .jpg" alt="maul">
+    <h3> Mirza Maulana Ahmad</h3>
+    <p class="peran">Anggota 1</p>
+    <p>Progammer</p>
+    <div class="social-links">
+            <a href="https://www.instagram.com/mr.zaaa0?igsh=YmV6a3R0dzh1czA4"><i class="fab fa-instagram"></i></a>
+            <a href="https://github.com/mauul275"><i class="fab fa-github"></i></a>
+            <a href="https://www.tiktok.com/@mauul.100?_t=ZS-90A6OAg6nH3&_r=1"><i class="fab fa-tiktok"></i></a>
+        </div>
+</div>
+        
+<div class="team-member">
+    <img src="assets/Team/ismail.jpg" alt="mail">
+    <h3> Ismail Sarji Pane</h3>
+    <p class="peran">Anggota 2</p>
+    <p>Progammer</p>
+    <div class="social-links">
+            <a href="https://www.instagram.com/ismail_sarjiiii/"><i class="fab fa-instagram"></i></a>
+            <a href="https://github.com/ismailsarji"><i class="fab fa-github"></i></a>
+            <a href="https://www.tiktok.com/@cor4zonn4?_t=ZS-90AmfeyQHJ6&_r=1"><i class="fab fa-tiktok"></i></a>
+        </div>
+</div>
+
+<div class="team-member">
+    <img src="assets/Team/foto 1.jpg" alt="misbah">
+    <h3> M.Mishbahus Surur</h3>
+    <p class="peran">Anggota 3</p>
+    <p>Progammer</p>
+    <div class="social-links">
+            <a href="https://www.instagram.com/misbahssrr_/"><i class="fab fa-instagram"></i></a>
+            <a href="https://github.com/Misbahssrr"><i class="fab fa-github"></i></a>
+            <a href="https://www.tiktok.com/@misbahssrr"><i class="fab fa-tiktok"></i></a>
+        </div>
+</div>
+
+<div class="team-member">
+    <img src="assets/Team/M Fathin Alhakim.jpg" alt="hakim">
+    <h3> M. Fathin Alhakim</h3>
+    <p class="peran">Anggota4</p>
+    <p>Progammer</p>
+    <div class="social-links">
+            <a href="https://www.instagram.com/mfthn_alhakim?igsh=bXl6NjdreDR0dTE0"><i class="fab fa-instagram"></i></a>
+            <a href="https://github.com/mfathinalhakim"><i class="fab fa-github"></i></a>
+            <a href="http://tiktok.com/@mfthn_alhakim"><i class="fab fa-tiktok"></i></a>
+        </div>
+</div>
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">Hubungi Kami</h2>
+                    <p class="contact-subtitle">
+                        Siap untuk petualangan tak terlupakan? Hubungi tim kami untuk konsultasi gratis!
+                    </p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <h4>Alamat</h4>
+                                <p>Jl. Veteran No. 12, Malang<br>Jawa Timur 65145</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-text">
+                                <h4>Telepon</h4>
+                                <p>+62 341 123456<br>+62 812 3456 7890</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>info@malangscape.com<br>booking@malangscape.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="No. Telepon" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Malangscape</h3>
+                    <p class="footer-text">
+                        Wujudkan petualangan impian Anda bersama kami di keindahan Malang yang tak terlupakan.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Layanan</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Wisata Sejarah</a></li>
+                        <li><a href="#services">Wisata Alam</a></li>
+                        <li><a href="#services">City Tour</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Kontak</h4>
+                    <ul class="footer-links">
+                        <li>📍 Jl. Veteran No. 12, Malang</li>
+                        <li>📞 +62 341 123456</li>
+                        <li>✉️ info@malangscape.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Malangscape. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

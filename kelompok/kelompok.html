@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!--MAUL-->
+     <section class="wisata-section">
+    <h2>Destinasi Wisata Populer di Malang</h2>
+    <div class="wisata-container">
+
+      <!-- Bromo -->
+      <div class="wisata-card">
+        <div class="label">OPEN TRIP</div>
+        <img src="bromo.png" alt="Gunung Bromo">
+        <div class="wisata-content">
+          <h3>Gunung Bromo</h3>
+          <p class="harga">Harga Rp 275.000/orang</p>
+          <p><strong>Alamat:</strong> Taman Nasional Bromo Tengger Semeru, Probolinggo, Jawa Timur.</p>
+          <p>Gunung Bromo terkenal dengan keindahan sunrise, lautan pasir, dan kawah yang mempesona.</p>
+          <div class="btn-group">
+            <button class="btn-detail" onclick="openModal('modal-bromo')">Detail</button>
+            <a href="https://wa.me/6285649518952" class="btn-go">Let's Go!</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coban Rondo -->
+      <div class="wisata-card">
+        <div class="label">OPEN TRIP</div>
+        <img src="cobanrondo.png" alt="Coban Rondo">
+        <div class="wisata-content">
+          <h3>Air Terjun Coban Rondo</h3>
+          <p class="harga">Harga Rp 50.000/orang</p>
+          <p><strong>Alamat:</strong> Desa Pandesari, Kecamatan Pujon, Kabupaten Malang.</p>
+          <p>Air terjun setinggi 84 meter dengan suasana sejuk, dikelilingi hutan pinus dan taman labirin.</p>
+          <div class="btn-group">
+            <button class="btn-detail" onclick="openModal('modal-coban')">Detail</button>
+            <a href="https://wa.me/6285649518952" class="btn-go">Let's Go!</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Balekambang -->
+      <div class="wisata-card">
+        <div class="label">OPEN TRIP</div>
+        <img src="Pantai Balekambang.png" alt="Pantai Balekambang">
+        <div class="wisata-content">
+          <h3>Pantai Balekambang</h3>
+          <p class="harga">Harga Rp 35.000/orang</p>
+          <p><strong>Alamat:</strong> Desa Srigonco, Kecamatan Bantur, Kabupaten Malang.</p>
+          <p>Pantai indah dengan pura di atas karang, dikenal sebagai "Tanah Lot-nya Malang".</p>
+          <div class="btn-group">
+            <button class="btn-detail" onclick="openModal('modal-balekambang')">Detail</button>
+            <a href="https://wa.me/6285649518952" class="btn-go">Let's Go!</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= MODAL ================= -->
+
+  <!-- Modal Bromo -->
+  <div class="modal" id="modal-bromo">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal-bromo')">&times;</span>
+      <h2>Gunung Bromo</h2>
+      <p><strong>Harga:</strong> Rp 275.000/orang</p>
+      <p><strong>Alamat:</strong> Taman Nasional Bromo Tengger Semeru, Probolinggo, Jawa Timur.</p>
+      <p>Gunung Bromo menawarkan pengalaman sunrise spektakuler, lautan pasir, dan spot foto yang ikonik. 
+         Paket wisata sudah termasuk transportasi jeep, tiket masuk, pemandu, serta sarapan ringan.</p>
+      <p><strong>Fasilitas:</strong> Transportasi, Jeep, Pemandu, Tiket masuk, Makan ringan</p>
+      <p><strong>Jam Operasional:</strong> 03.00 - 10.00 WIB</p>
+      <p><strong>Kontak WA:</strong> <a href="https://wa.me/6285649518952" target="_blank">085649518952</a></p>
+    </div>
+  </div>
+
+  <!-- Modal Coban Rondo -->
+  <div class="modal" id="modal-coban">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal-coban')">&times;</span>
+      <h2>Air Terjun Coban Rondo</h2>
+      <p><strong>Harga:</strong> Rp 50.000/orang</p>
+      <p><strong>Alamat:</strong> Desa Pandesari, Kecamatan Pujon, Kabupaten Malang.</p>
+      <p>Air Terjun Coban Rondo setinggi 84 meter ini dikelilingi hutan pinus yang asri. 
+         Tersedia taman labirin, area outbound, dan spot foto menarik.</p>
+      <p><strong>Fasilitas:</strong> Tiket masuk, Area camping, Outbound, Taman labirin</p>
+      <p><strong>Jam Operasional:</strong> 07.00 - 17.00 WIB</p>
+      <p><strong>Kontak WA:</strong> <a href="https://wa.me/6285649518952" target="_blank">085649518952</a></p>
+    </div>
+  </div>
+
+  <!-- Modal Balekambang -->
+  <div class="modal" id="modal-balekambang">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal-balekambang')">&times;</span>
+      <h2>Pantai Balekambang</h2>
+      <p><strong>Harga:</strong> Rp 35.000/orang</p>
+      <p><strong>Alamat:</strong> Dusun Sumber Jambe, Desa Srigonco, Kecamatan Bantur, Kabupaten Malang.</p>
+      <p>Pantai Balekambang terkenal dengan pura di atas batu karang yang menyerupai Tanah Lot di Bali. 
+         Cocok untuk liburan keluarga maupun hunting foto.</p>
+      <p><strong>Fasilitas:</strong> Tiket masuk, Area parkir, Gazebo, Warung makan</p>
+      <p><strong>Jam Operasional:</strong> 06.00 - 18.00 WIB</p>
+      <p><strong>Kontak WA:</strong> <a href="https://wa.me/6285649518952" target="_blank">085649518952</a></p>
+    </div>
+  </div>
+
+  <script>
+    function openModal(id) {
+      document.getElementById(id).style.display = "flex";
+    }
+    function closeModal(id) {
+      document.getElementById(id).style.display = "none";
+    }
+    window.onclick = function(event) {
+      const modals = document.querySelectorAll(".modal");
+      modals.forEach(modal => {
+        if (event.target === modal) {
+          modal.style.display = "none";
+        }
+      });
+    }
+  </script>
+
+
+</body>
+</html>
